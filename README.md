@@ -9,6 +9,8 @@
 
 [🌐 وب‌سایت](https://linkresan.ir) · [💳 قیمت‌گذاری](https://linkresan.ir/pricing) · [📚 دانش‌نامه](https://linkresan.ir/knowledge) · [🧩 توسعه‌دهندگان](docs/DEVELOPERS.md)
 
+[🎬 ویدئوی معرفی (۳۰ ثانیه)](https://www.aparat.com/v/lgte1a5) · [📸 اینستاگرام](https://www.instagram.com/linkresan.ir) · [📲 کافه‌بازار](https://cafebazaar.ir/app/ir.linkresan.mobile)
+
 </div>
 
 ---
@@ -58,7 +60,7 @@
 | Localization | Persian / RTL | ✅ Shipped |
 | Billing | پرداخت ریالی | ✅ Shipped |
 | Billing | پرداخت رمزارزی | ❌ Not shipped |
-| Mobile | اپ Native اندروید (Kotlin + Compose) و iOS (SwiftUI) | ✅ Shipped — v7.21.1 |
+| Mobile | اپ Native اندروید (Kotlin + Compose) و iOS (SwiftUI) | ✅ Shipped — v7.21.2 (کافه‌بازار + گیت‌هاب) |
 | Open Source | مواد عمومی منتخب | 🟡 Partial — commercial Production is private |
 
 > `Partial` و `Preview` عمداً به‌عنوان `Shipped` تبلیغ نمی‌شوند. وضعیت عمومی باید با product truth تأییدشده در Production هم‌راستا بماند.
@@ -67,13 +69,14 @@
 
 ## 📥 دانلود اپ موبایل | Mobile app downloads
 
-از نسخه **v7.16.0** اپ لینک‌رسان **کاملاً Native** است: اندروید با Kotlin + Jetpack Compose و iOS با SwiftUI. نسخه فعلی **v7.21.1**: پایدارترین نسخه تا امروز — اپ حتی در صورت بروز خطای غیرمنتظره بسته نمی‌شود و خودش بازیابی می‌کند، و در صورت وجود هر مشکل، گزارش آن به‌صورت خودکار برای پشتیبانی ارسال می‌شود.
+از نسخه **v7.16.0** اپ لینک‌رسان **کاملاً Native** است: اندروید با Kotlin + Jetpack Compose و iOS با SwiftUI. نسخه فعلی **v7.21.2**: پایدارترین نسخه تا امروز — و حالا لینک‌رسان در **کافه‌بازار** هم منتشر شده است؛ برای کاربران ایرانی، نصب و به‌روزرسانی از خود بازار ساده‌ترین مسیر است. اپ حتی در صورت بروز خطای غیرمنتظره بسته نمی‌شود و خودش بازیابی می‌کند، و در صورت وجود هر مشکل، گزارش آن به‌صورت خودکار برای پشتیبانی ارسال می‌شود.
 
 | پلتفرم | فایل | حجم | نکته |
 |---|---|---|---|
-| Android | [LinkResan-Android-v7.21.1.apk](https://github.com/LinkResan/LinkResan/releases/download/v7.21.1/LinkResan-Android-v7.21.1.apk) | **۲.۹ MB** | نصب مستقیم روی نسخه قبلی (امضای پایدار) |
-| Android (Play) | [LinkResan-Android-v7.21.1.aab](https://github.com/LinkResan/LinkResan/releases/download/v7.21.1/LinkResan-Android-v7.21.1.aab) | ۵.۴ MB | بسته Android App Bundle برای انتشار در Google Play |
-| iOS | [LinkResan-iOS-Simulator-v7.21.1.zip](https://github.com/LinkResan/LinkResan/releases/download/v7.21.1/LinkResan-iOS-Simulator-v7.21.1.zip) | ۱.۵ MB | بیلد شبیه‌ساز SwiftUI (TestFlight پس از حساب Apple Developer) |
+| Android | [LinkResan-Android-v7.21.2.apk](https://github.com/LinkResan/LinkResan/releases/download/v7.21.2/LinkResan-Android-v7.21.2.apk) | **۲.۹ MB** | نصب مستقیم روی نسخه قبلی (امضای پایدار) |
+| Android (Play) | [LinkResan-Android-v7.21.2.aab](https://github.com/LinkResan/LinkResan/releases/download/v7.21.2/LinkResan-Android-v7.21.2.aab) | ۵.۴ MB | بسته Android App Bundle برای انتشار در Google Play |
+| **کافه‌بازار** | جستجوی «لینک‌رسان» در خود [کافه‌بازار](https://cafebazaar.ir/app/ir.linkresan.mobile) | — | نسخه اختصاصی بازار؛ به‌روزرسانی فقط از خود بازار (پیشنهادی برای ایران) |
+| iOS | [LinkResan-iOS-Simulator-v7.21.2.zip](https://github.com/LinkResan/LinkResan/releases/download/v7.21.2/LinkResan-iOS-Simulator-v7.21.2.zip) | ۱.۵ MB | بیلد شبیه‌ساز SwiftUI (TestFlight پس از حساب Apple Developer) |
 
 ویژگی‌ها: ورود بی‌دغدغه (نمایش رمز با دکمه چشم + پاک‌سازی خودکار نویسه‌های نامرئی) • فارسی پیش‌فرض + راست‌به‌چپ کامل • تعویض زبان در صفحه ورود • فونت وزیرمتن • دارک مود/روشن انتخابی • همه امکانات سایت داخل اپ • بازیابی خودکار از خطا • به‌روزرسانی از داخل اپ • آیکن رسمی لینک‌رسان • آماده Google Play — [Release notes →](https://github.com/LinkResan/LinkResan/releases)
 
