@@ -8,7 +8,20 @@
 
 ## Current synchronization status
 
-Public product truth in this repository is synchronized through **2026-11-22**.
+Public product truth in this repository is synchronized through **2026-12-13**.
+
+## 2026-12-13 — Plan-based capabilities, effective-plan truth & CRM payment visibility
+
+### Public-safe release summary
+- Server-side plan gating now enforces the public pricing comparison exactly: smart-link routing rules (1 / 5 / unlimited by plan), top-links analytics with per-link drill-down, statistics CSV/XLSX export and device/OS/browser analytics dimensions (v7.30.0).
+- Effective-plan truth: the real subscription plan is now shown in the dashboard, login and CRM; active subscribers are no longer reported as "free" (v7.30.0).
+- CRM payment visibility: payment search across all accounts by email, name, Zarinpal authority, RefID or plan key, plus a Zarinpal reconciliation action for gateway-verified payments stuck pending locally (v7.30.0).
+- Persian-digit email tolerance: registration canonicalizes Persian/Arabic-Indic digits; login and CRM search match both forms (v7.30.0).
+- Mobile apps v7.21.3: human-readable Persian server error messages instead of technical codes; Cafe Bazaar distribution live (v7.30.1).
+- Showcase snapshot refreshed: README latest-changes table (v7.28.0 – v7.30.1), plan-based product-status rows, mobile download links, and the roadmap "active development wave" (founder-ordered, 2026-12-01 review).
+
+### Confidentiality boundary
+Entitlement-catalog implementation, CRM internals, reconciliation tooling details, customer records and operational evidence remain private.
 
 ## 2026-11-22 — CI reliability, knowledge cadence & Release Center integrity
 

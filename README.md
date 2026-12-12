@@ -25,6 +25,19 @@
 
 ---
 
+## تازه‌ترین تغییرات | Latest changes
+
+| نسخه | تغییرات کلیدی (خلاصهٔ عمومی) |
+|---|---|
+| **v7.30.1** — ۱۴۰۵/۰۹/۲۲ | پیام‌های خطای اپ اندروید و iOS خواناتر شدند؛ راهنمایی فارسی سرور به‌جای کد فنی نمایش داده می‌شود |
+| **v7.30.0** — ۱۴۰۵/۰۹/۲۲ | دسترسی به هر قابلیت دقیقاً بر اساس پلن، سمت سرور و در رابط کاربری اعمال می‌شود (لینک هوشمند، برترین لینک‌ها، خروجی CSV/Excel، تحلیل دستگاه/سیستم‌عامل/مرورگر) • سقف قوانین مسیریابی هوشمند بر اساس پلن (۱/۵/نامحدود) • نمایش پلن واقعی اشتراک در داشبورد و ورود • جستجوی پرداخت و همسان‌سازی با زرین‌پال در پنل مدیریت |
+| **v7.29.0** — ۱۴۰۵/۰۹/۲۱ | مقالهٔ جدید پایگاه دانش «کوتاه کردن لینک چطور انجام می‌شود؟» با مقایسهٔ کوتاه‌کننده‌های ایرانی • بخش پلن فعلی و ارتقا در داشبورد • بهینه‌سازی سئو/GEO صفحهٔ کوتاه‌کننده و مقایسهٔ ۸ سرویس |
+| **v7.28.0** — ۱۴۰۵/۰۹/۱۹ | راهنمای پلن‌ها و قیمت‌گذاری در پایگاه دانش • دوبرابر شدن سهمیه‌های همهٔ پلن‌های پولی |
+
+[سایر تغییرات →](https://linkresan.ir/releases) · [Release policy →](docs/RELEASE_POLICY.md)
+
+---
+
 ## چهار ستون محصول | Product pillars
 
 | 🔗 Link Management | 📊 Analytics | ✨ Intelligence | 🧩 Platform |
@@ -49,7 +62,12 @@
 | Link Management | ساخت انبوه CSV | ✅ Shipped |
 | Intelligence | تولید نام با AI | ✅ Shipped |
 | Analytics | آمار کلیک | ✅ Shipped |
-| Analytics | مرورگر/سیستم‌عامل و نمودار هفتگی | 🟡 Partial |
+| Analytics | تحلیل دستگاه/سیستم‌عامل/مرورگر | ✅ Shipped — از پلن پایه (طبق پلن) |
+| Analytics | نمودار هفتگی | ✅ Shipped — از پلن حرفه‌ای (طبق پلن) |
+| Analytics | برترین لینک‌ها و تحلیل عمق هر لینک | ✅ Shipped — حرفه‌ای و سازمانی |
+| Analytics | خروجی CSV/Excel از آمار | ✅ Shipped — از پلن پایه |
+| Intelligence | لینک هوشمند (مسیریابی بر اساس کشور/دستگاه) | ✅ Shipped — پایه ۱ قانون، حرفه‌ای ۵، سازمانی نامحدود |
+| Link Management | خروجی انبوه از یک لینک | ✅ Shipped — طبق پلن |
 | Analytics | نگهداری داده تحلیلی بر اساس پلن | 🟡 Partial |
 | Campaigns | UTM Builder | 🟡 Partial |
 | Branding | دامنه اختصاصی | ✅ Shipped |
@@ -60,7 +78,7 @@
 | Localization | Persian / RTL | ✅ Shipped |
 | Billing | پرداخت ریالی | ✅ Shipped |
 | Billing | پرداخت رمزارزی | ❌ Not shipped |
-| Mobile | اپ Native اندروید (Kotlin + Compose) و iOS (SwiftUI) | ✅ Shipped — v7.21.2 (کافه‌بازار + گیت‌هاب) |
+| Mobile | اپ Native اندروید (Kotlin + Compose) و iOS (SwiftUI) | ✅ Shipped — v7.21.3 (کافه‌بازار + گیت‌هاب) |
 | Open Source | مواد عمومی منتخب | 🟡 Partial — commercial Production is private |
 
 > `Partial` و `Preview` عمداً به‌عنوان `Shipped` تبلیغ نمی‌شوند. وضعیت عمومی باید با product truth تأییدشده در Production هم‌راستا بماند.
@@ -69,14 +87,14 @@
 
 ## 📥 دانلود اپ موبایل | Mobile app downloads
 
-از نسخه **v7.16.0** اپ لینک‌رسان **کاملاً Native** است: اندروید با Kotlin + Jetpack Compose و iOS با SwiftUI. نسخه فعلی **v7.21.2**: پایدارترین نسخه تا امروز — و حالا لینک‌رسان در **کافه‌بازار** هم منتشر شده است؛ برای کاربران ایرانی، نصب و به‌روزرسانی از خود بازار ساده‌ترین مسیر است. اپ حتی در صورت بروز خطای غیرمنتظره بسته نمی‌شود و خودش بازیابی می‌کند، و در صورت وجود هر مشکل، گزارش آن به‌صورت خودکار برای پشتیبانی ارسال می‌شود.
+از نسخه **v7.16.0** اپ لینک‌رسان **کاملاً Native** است: اندروید با Kotlin + Jetpack Compose و iOS با SwiftUI. نسخه فعلی **v7.21.3**: پایدارترین نسخه تا امروز — و حالا لینک‌رسان در **کافه‌بازار** هم منتشر شده است؛ برای کاربران ایرانی، نصب و به‌روزرسانی از خود بازار ساده‌ترین مسیر است. اپ حتی در صورت بروز خطای غیرمنتظره بسته نمی‌شود و خودش بازیابی می‌کند، و در صورت وجود هر مشکل، گزارش آن به‌صورت خودکار برای پشتیبانی ارسال می‌شود.
 
 | پلتفرم | فایل | حجم | نکته |
 |---|---|---|---|
-| Android | [LinkResan-Android-v7.21.2.apk](https://github.com/LinkResan/LinkResan/releases/download/v7.21.2/LinkResan-Android-v7.21.2.apk) | **۲.۹ MB** | نصب مستقیم روی نسخه قبلی (امضای پایدار) |
-| Android (Play) | [LinkResan-Android-v7.21.2.aab](https://github.com/LinkResan/LinkResan/releases/download/v7.21.2/LinkResan-Android-v7.21.2.aab) | ۵.۴ MB | بسته Android App Bundle برای انتشار در Google Play |
+| Android | [LinkResan-Android-v7.21.3.apk](https://github.com/LinkResan/LinkResan/releases/download/v7.21.3/LinkResan-Android-v7.21.3.apk) | **۲.۹ MB** | نصب مستقیم روی نسخه قبلی (امضای پایدار) |
+| Android (Play) | [LinkResan-Android-v7.21.3.aab](https://github.com/LinkResan/LinkResan/releases/download/v7.21.3/LinkResan-Android-v7.21.3.aab) | ۵.۴ MB | بسته Android App Bundle برای انتشار در Google Play |
 | **کافه‌بازار** | جستجوی «لینک‌رسان» در خود [کافه‌بازار](https://cafebazaar.ir/app/ir.linkresan.mobile) | — | نسخه اختصاصی بازار؛ به‌روزرسانی فقط از خود بازار (پیشنهادی برای ایران) |
-| iOS | [LinkResan-iOS-Simulator-v7.21.2.zip](https://github.com/LinkResan/LinkResan/releases/download/v7.21.2/LinkResan-iOS-Simulator-v7.21.2.zip) | ۱.۵ MB | بیلد شبیه‌ساز SwiftUI (TestFlight پس از حساب Apple Developer) |
+| iOS | [LinkResan-iOS-Simulator-v7.21.2.zip](https://github.com/LinkResan/LinkResan/releases/download/v7.21.2/LinkResan-iOS-Simulator-v7.21.2.zip) | ۱.۵ MB | بیلد شبیه‌ساز SwiftUI — آخرین بیلد: v7.21.2 (TestFlight پس از حساب Apple Developer) |
 
 ویژگی‌ها: ورود بی‌دغدغه (نمایش رمز با دکمه چشم + پاک‌سازی خودکار نویسه‌های نامرئی) • فارسی پیش‌فرض + راست‌به‌چپ کامل • تعویض زبان در صفحه ورود • فونت وزیرمتن • دارک مود/روشن انتخابی • همه امکانات سایت داخل اپ • بازیابی خودکار از خطا • به‌روزرسانی از داخل اپ • آیکن رسمی لینک‌رسان • آماده Google Play — [Release notes →](https://github.com/LinkResan/LinkResan/releases)
 
@@ -101,16 +119,16 @@ API Keys، Webhooks و سطح عمومی مستندات integration بدون ا�
 
 ## پلن‌ها | Plans
 
-LinkResan چهار tier محصول دارد: **Free، Basic، Pro، Enterprise**. قیمت و entitlementها ممکن است تغییر کنند؛ صفحه [Pricing](https://linkresan.ir/pricing) مرجع عمومی قیمت است.
+LinkResan چهار tier محصول دارد: **Free، Basic، Pro، Enterprise**. قیمت و entitlementها ممکن است تغییر کنند؛ صفحه [Pricing](https://linkresan.ir/pricing) و جدول کامل مقایسهٔ ۳۰+ قابلیت مرجع عمومی هستند. دسترسی به هر قابلیت سمت سرور و بر اساس همان جدول اعمال می‌شود.
 
-| Plan | لینک ماهانه | API Keys | Webhooks | Team |
-|---|---:|---:|---:|---:|
-| Free | 50 | 1 | 1 | 2 |
-| Basic | Unlimited | 2 | 2 | 5 |
-| Pro | — | 5 | 5 | 10 |
-| Enterprise | — | 20 | 20 | 25 |
+| Plan | لینک ماهانه | لینک هوشمند | API Keys | Webhooks | Team | تحلیل حرفه‌ای |
+|---|---:|---:|---:|---:|---:|---|
+| Free | 50 | — | 1 | 1 | 2 | پایه |
+| Basic | Unlimited | 1 قانون | 2 | 2 | 5 | کامل + خروجی CSV |
+| Pro | Unlimited | 5 قانون | 5 | 5 | 10 | کامل + برترین لینک‌ها |
+| Enterprise | Unlimited | نامحدود | 20 | 20 | 25 | کامل + پشتیبانی ۲۴/۷ |
 
-Enterprise همچنین تا ۵ دامنه اختصاصی را در entitlement فعلی پوشش می‌دهد.
+سازمانی همچنین تا ۵ دامنه اختصاصی را در entitlement فعلی پوشش می‌دهد.
 
 ---
 
@@ -157,7 +175,7 @@ flowchart LR
 Public material فقط claimهایی را منتشر می‌کند که قابل اتکا و public-safe باشند:
 
 - authentication و session handling در سمت سرور enforce می‌شوند؛
-- plan/entitlement enforcement server-authoritative است؛
+- plan/entitlement enforcement server-authoritative است و از v7.30.0 برای همهٔ قابلیت‌های پلنی (از جمله لینک هوشمند، برترین لینک‌ها و خروجی گزارش‌ها) در سطح API اعمال می‌شود؛
 - پرداخت ریالی فقط بعد از verification معتبر مبنای entitlement قرار می‌گیرد؛
 - secrets، credentials، session tokens، customer data، database URLs، gateway identifiers و private audit evidence وارد public sync نمی‌شوند؛
 - همگام‌سازی عمومی allowlist-based و fail-closed است؛
@@ -185,7 +203,7 @@ Public material فقط claimهایی را منتشر می‌کند که قابل
 
 ## Public / Private boundary
 
-### Public — `AmirMotefaker/LinkResan`
+### Public — `LinkResan/LinkResan` (سازمان رسمی | official organization)
 
 - brand and product showcase
 - public-safe capability/status documentation
@@ -219,7 +237,7 @@ Public updates are prepared from explicitly allowlisted Production material and 
 - Product: https://linkresan.ir
 - Knowledge base: https://linkresan.ir/knowledge
 - Contact: https://linkresan.ir/contact
-- Public issues: https://github.com/AmirMotefaker/LinkResan/issues
+- Public issues: https://github.com/LinkResan/LinkResan/issues
 
 ---
 
@@ -227,6 +245,6 @@ Public updates are prepared from explicitly allowlisted Production material and 
 
 **LinkResan — ساخت لینک کمتر نیست؛ مدیریت تجربه لینک است.**
 
-<sub>Public snapshot source milestone: `519f1cd534ea3fd1514e3026cf94fc051e003aad` · generated: `2026-11-26T17:08:18+03:30`</sub>
+<sub>Public snapshot source milestone: `{{PRODUCTION_MILESTONE}}` · generated: `{{GENERATED_AT}}`</sub>
 
 </div>

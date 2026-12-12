@@ -9,6 +9,8 @@
     "noAdminCrmInternals": true,
     "allowlistOnly": true
   },
+  "latestVersion": "v7.30.1",
+  "latestVersionDate": "2026-12-13",
   "categories": {
     "linkManagement": "shipped",
     "analytics": "partial",
@@ -16,8 +18,11 @@
     "billingCrypto": "not-shipped",
     "mobileNative": "preview"
   },
+  "planGating": {
+    "serverEnforced": true,
+    "since": "v7.30.0",
+    "note": "Every plan-level capability (smart links, top-links analytics, CSV/XLSX export, device dimensions and quotas) is enforced server-side against the entitlement catalog that matches the public pricing comparison."
+  },
   "mobileNative": "shipped",
-  "mobileNativeVersion": "v7.21.1",
-  "sourceMilestone": "519f1cd534ea3fd1514e3026cf94fc051e003aad",
-  "generatedAt": "2026-11-26T17:08:18+03:30"
+  "mobileNativeVersion": "v7.21.3"
 }
