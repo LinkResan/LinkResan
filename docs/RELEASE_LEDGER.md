@@ -8,7 +8,21 @@
 
 ## Current synchronization status
 
-Public product truth in this repository is synchronized through **2026-12-13**.
+Public product truth in this repository is synchronized through **2026-12-14**.
+
+## 2026-12-14 — Web v7.31.0 fixes live, mobile v7.21.4 store rollout & Play-clean bundle
+
+### Public-safe release summary
+- AI product page (/products/ai) got a full graphic redesign — animated hero, interactive AI Slug demo, smart-slug anatomy infographic — and the competitor comparison pages were refreshed with the v7.30 four-plan feature matrix (v7.31.0).
+- Site-wide language switching now works on every page (the فارسی/EN switcher reaches all product, compare, pricing, knowledge, auth, legal, bio and changelog pages, Persian and English); the AI page headline typography bug was fixed (v7.31.0).
+- Contact page map now renders inside Iran: the blocked Google Maps embed was replaced with OpenStreetMap plus office GeoCoordinates/PostalAddress structured data (v7.31.0).
+- AI page SEO/GEO upgraded for 2026 methods — SoftwareApplication + Speakable structured data, robots directives, keyword-anchored internal links, llms.txt update — and the Status dashboard keyword matrix grew from 5 to 14 link-shortener keywords applied across site metadata (v7.31.0).
+- Mobile apps v7.21.4 (build 72014) store rollout: Cafe Bazaar users upgrading from v7.21.3 now receive the human-readable Persian server error messages documented in v7.30.1; Android and iOS are version-locked at 7.21.4 (v7.31.1).
+- Google Play bundle rebuilt store-clean: the AAB is produced from the INTERNET-only store flavor with no REQUEST_INSTALL_PACKAGES and no self-update code, enforced by a new CI bundle guard; the previous github-flavor AAB (which carried the in-app installer) is retired (v7.31.1).
+- Showcase snapshot refreshed: README latest-changes rows (v7.31.0, v7.31.1), mobile download links v7.21.4 (direct APK, Play AAB, iOS simulator build), status.json latestVersion v7.31.1.
+
+### Confidentiality boundary
+Frontend implementation, entitlement-catalog internals, store signing keys, keystore material and operational evidence remain private. No customer data, no gateway credentials, no deployment topology is included.
 
 ## 2026-12-13 — Plan-based capabilities, effective-plan truth & CRM payment visibility
 

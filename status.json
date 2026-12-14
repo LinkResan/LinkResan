@@ -9,8 +9,8 @@
     "noAdminCrmInternals": true,
     "allowlistOnly": true
   },
-  "latestVersion": "v7.30.1",
-  "latestVersionDate": "2026-12-13",
+  "latestVersion": "v7.31.1",
+  "latestVersionDate": "2026-12-14",
   "categories": {
     "linkManagement": "shipped",
     "analytics": "partial",
@@ -24,5 +24,5 @@
     "note": "Every plan-level capability (smart links, top-links analytics, CSV/XLSX export, device dimensions and quotas) is enforced server-side against the entitlement catalog that matches the public pricing comparison."
   },
   "mobileNative": "shipped",
-  "mobileNativeVersion": "v7.21.3"
+  "mobileNativeVersion": "v7.21.4"
 }

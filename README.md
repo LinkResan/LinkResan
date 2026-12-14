@@ -29,6 +29,8 @@
 
 | نسخه | تغییرات کلیدی (خلاصهٔ عمومی) |
 |---|---|
+| **v7.31.1** — ۱۴۰۵/۰۹/۲۳ | انتشار نسخه ۷.۲۱.۴ اپ موبایل برای فروشگاه‌ها: کاربران کافه‌بازار پیام‌های خطای خوانای سرور را دریافت می‌کنند، بسته اندروید مخصوص Google Play بدون هیچ کد نصب داخلی ساخته می‌شود و اپ iOS هم‌نسخه شد |
+| **v7.31.0** — ۱۴۰۵/۰۹/۲۲ | بازطراحی گرافیکی صفحه هوش مصنوعی (/products/ai) + به‌روزرسانی صفحات مقایسه رقبا با قابلیت‌های v7.30 • تعویض زبان در همه صفحات سایت • نقشه OpenStreetMap در صفحه تماس (بدون تحریم، بدون هزینه) • ارتقای سئو/GEO صفحه هوش مصنوعی + ۹ کلمه کلیدی جدید کوتاه‌کننده لینک در پایش Status |
 | **v7.30.1** — ۱۴۰۵/۰۹/۲۲ | پیام‌های خطای اپ اندروید و iOS خواناتر شدند؛ راهنمایی فارسی سرور به‌جای کد فنی نمایش داده می‌شود |
 | **v7.30.0** — ۱۴۰۵/۰۹/۲۲ | دسترسی به هر قابلیت دقیقاً بر اساس پلن، سمت سرور و در رابط کاربری اعمال می‌شود (لینک هوشمند، برترین لینک‌ها، خروجی CSV/Excel، تحلیل دستگاه/سیستم‌عامل/مرورگر) • سقف قوانین مسیریابی هوشمند بر اساس پلن (۱/۵/نامحدود) • نمایش پلن واقعی اشتراک در داشبورد و ورود • جستجوی پرداخت و همسان‌سازی با زرین‌پال در پنل مدیریت |
 | **v7.29.0** — ۱۴۰۵/۰۹/۲۱ | مقالهٔ جدید پایگاه دانش «کوتاه کردن لینک چطور انجام می‌شود؟» با مقایسهٔ کوتاه‌کننده‌های ایرانی • بخش پلن فعلی و ارتقا در داشبورد • بهینه‌سازی سئو/GEO صفحهٔ کوتاه‌کننده و مقایسهٔ ۸ سرویس |
@@ -78,7 +80,7 @@
 | Localization | Persian / RTL | ✅ Shipped |
 | Billing | پرداخت ریالی | ✅ Shipped |
 | Billing | پرداخت رمزارزی | ❌ Not shipped |
-| Mobile | اپ Native اندروید (Kotlin + Compose) و iOS (SwiftUI) | ✅ Shipped — v7.21.3 (کافه‌بازار + گیت‌هاب) |
+| Mobile | اپ Native اندروید (Kotlin + Compose) و iOS (SwiftUI) | ✅ Shipped — v7.21.4 (کافه‌بازار + گیت‌هاب؛ iOS هم‌نسخه) |
 | Open Source | مواد عمومی منتخب | 🟡 Partial — commercial Production is private |
 
 > `Partial` و `Preview` عمداً به‌عنوان `Shipped` تبلیغ نمی‌شوند. وضعیت عمومی باید با product truth تأییدشده در Production هم‌راستا بماند.
@@ -87,14 +89,14 @@
 
 ## 📥 دانلود اپ موبایل | Mobile app downloads
 
-از نسخه **v7.16.0** اپ لینک‌رسان **کاملاً Native** است: اندروید با Kotlin + Jetpack Compose و iOS با SwiftUI. نسخه فعلی **v7.21.3**: پایدارترین نسخه تا امروز — و حالا لینک‌رسان در **کافه‌بازار** هم منتشر شده است؛ برای کاربران ایرانی، نصب و به‌روزرسانی از خود بازار ساده‌ترین مسیر است. اپ حتی در صورت بروز خطای غیرمنتظره بسته نمی‌شود و خودش بازیابی می‌کند، و در صورت وجود هر مشکل، گزارش آن به‌صورت خودکار برای پشتیبانی ارسال می‌شود.
+از نسخه **v7.16.0** اپ لینک‌رسان **کاملاً Native** است: اندروید با Kotlin + Jetpack Compose و iOS با SwiftUI. نسخه فعلی **v7.21.4**: پایدارترین نسخه تا امروز — و حالا لینک‌رسان در **کافه‌بازار** هم منتشر شده است؛ برای کاربران ایرانی، نصب و به‌روزرسانی از خود بازار ساده‌ترین مسیر است. اپ حتی در صورت بروز خطای غیرمنتظره بسته نمی‌شود و خودش بازیابی می‌کند، و در صورت وجود هر مشکل، گزارش آن به‌صورت خودکار برای پشتیبانی ارسال می‌شود.
 
 | پلتفرم | فایل | حجم | نکته |
 |---|---|---|---|
-| Android | [LinkResan-Android-v7.21.3.apk](https://github.com/LinkResan/LinkResan/releases/download/v7.21.3/LinkResan-Android-v7.21.3.apk) | **۲.۹ MB** | نصب مستقیم روی نسخه قبلی (امضای پایدار) |
-| Android (Play) | [LinkResan-Android-v7.21.3.aab](https://github.com/LinkResan/LinkResan/releases/download/v7.21.3/LinkResan-Android-v7.21.3.aab) | ۵.۴ MB | بسته Android App Bundle برای انتشار در Google Play |
+| Android | [LinkResan-Android-v7.21.4.apk](https://github.com/LinkResan/LinkResan/releases/download/v7.21.4/LinkResan-Android-v7.21.4.apk) | **۲.۹ MB** | نصب مستقیم روی نسخه قبلی (امضای پایدار) |
+| Android (Play) | [LinkResan-Android-v7.21.4-play.aab](https://github.com/LinkResan/LinkResan/releases/download/v7.21.4/LinkResan-Android-v7.21.4-play.aab) | ۵.۳ MB | بسته تمیز مخصوص Google Play — فقط مجوز INTERNET، بدون مجوز REQUEST_INSTALL_PACKAGES و بدون کد به‌روزرسانی داخلی (تأییدشده با گارد خودکار CI) |
 | **کافه‌بازار** | جستجوی «لینک‌رسان» در خود [کافه‌بازار](https://cafebazaar.ir/app/ir.linkresan.mobile) | — | نسخه اختصاصی بازار؛ به‌روزرسانی فقط از خود بازار (پیشنهادی برای ایران) |
-| iOS | [LinkResan-iOS-Simulator-v7.21.2.zip](https://github.com/LinkResan/LinkResan/releases/download/v7.21.2/LinkResan-iOS-Simulator-v7.21.2.zip) | ۱.۵ MB | بیلد شبیه‌ساز SwiftUI — آخرین بیلد: v7.21.2 (TestFlight پس از حساب Apple Developer) |
+| iOS | [LinkResan-iOS-Simulator-v7.21.4.zip](https://github.com/LinkResan/LinkResan/releases/download/v7.21.4/LinkResan-iOS-Simulator-v7.21.4.zip) | ۱.۵ MB | بیلد شبیه‌ساز SwiftUI — آخرین بیلد: v7.21.4 (TestFlight پس از حساب Apple Developer) |
 
 ویژگی‌ها: ورود بی‌دغدغه (نمایش رمز با دکمه چشم + پاک‌سازی خودکار نویسه‌های نامرئی) • فارسی پیش‌فرض + راست‌به‌چپ کامل • تعویض زبان در صفحه ورود • فونت وزیرمتن • دارک مود/روشن انتخابی • همه امکانات سایت داخل اپ • بازیابی خودکار از خطا • به‌روزرسانی از داخل اپ • آیکن رسمی لینک‌رسان • آماده Google Play — [Release notes →](https://github.com/LinkResan/LinkResan/releases)
 
